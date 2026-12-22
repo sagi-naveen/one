@@ -33,7 +33,7 @@
 		
 		<repository>
 		    <id>nexusRepo</id>
-		    <url>http://3.107.242.161:8081/repository/myrepo/</url>
+		    <url>http://16.179.92.164:8081/repository/myrepo/</url>
 		</repository>
   	</distributionManagement>
 	
